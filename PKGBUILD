@@ -9,7 +9,7 @@ makedepends=('cmake' 'git' 'ninja' 'gcc' 'nasm')
 depends=()
 
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('9bb504c440209446444597414c438caa854a173f9145eb5794d6bb6aa6f7946e')
+sha256sums=('14655a1064193cd88afd3c7e87fb9dae066d6a8f3246a2a70543c3055b74cf79')
 
 build() {
     cmake -S "$srcdir/Bibble-$pkgver" \
