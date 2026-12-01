@@ -51,7 +51,13 @@ FetchContent_Declare(BibbleC
     GIT_SHALLOW    TRUE
 )
 
-FetchContent_MakeAvailable(BibbleBytecode BibbleOpcodes BibbleVM BibbleASM BibblIR BibbleC)
+FetchContent_Declare(BibbleLSP
+    GIT_REPOSITORY https://github.com/JannikBulow/BibbleLSP.git
+    GIT_TAG        master
+    GIT_SHALLOW    TRUE
+)
+
+FetchContent_MakeAvailable(BibbleBytecode BibbleOpcodes BibbleVM BibbleASM BibblIR BibbleC BibbleLSP)
 
 configure_package_config_file(
     cmake/BibbleConfig.cmake.in
