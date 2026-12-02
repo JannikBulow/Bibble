@@ -1,5 +1,5 @@
 pkgname=bibble
-pkgver=0.3.1
+pkgver=0.3.2
 pkgrel=1
 pkgdesc="Bibble SDK"
 arch=('x86_64')
@@ -9,7 +9,7 @@ makedepends=('cmake' 'git' 'ninja' 'gcc' 'nasm')
 depends=()
 
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('22957354128c01cd0d2668d6d0bb6a9ef2606d836c32fbab0fe3241ccf19b3a0')
+sha256sums=('d1b252b74de5521ae24e1b7d4f4036fbf31b1dc837692240752e790d11a0ab2b')
 
 build() {
     cmake -S "$srcdir/Bibble-$pkgver" \
